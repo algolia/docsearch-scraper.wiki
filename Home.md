@@ -1,1 +1,1 @@
-Welcome to the docsearch-scraper wiki!Hi Test Edit..
+Welcome to the docsearch-scraper wiki!
